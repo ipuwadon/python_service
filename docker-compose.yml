@@ -1,0 +1,9 @@
+services:
+  myservices:
+    build: .
+    container_name: myservices
+    ports:
+      - "8000:8000"
+    environment:
+      - GOLD_API_KEY=goldapi-bjhc1smldeeo4g-io
+    restart: always
